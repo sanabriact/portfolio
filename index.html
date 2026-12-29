@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,28 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portfolio of Juan Felipe Sanabria, featuring software development projects, technical skills, and contact information.">
     <meta name="theme-color" content="#101827">
-    <title>Juan Felipe Sanabria | Software Developer</title>
+    <title>Juan Felipe Sanabria - Software Engineering</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
     <nav class="site-nav" aria-label="Main navigation">
-        <a class="nav-brand" href="#home" aria-label="Juan Felipe Sanabria - Home">
-            <span class="brand-symbol">JS</span>
-            <span>Juan Felipe Sanabria</span>
-        </a>
-
-        <button
-            class="menu-toggle"
-            type="button"
-            aria-label="Open navigation menu"
-            aria-expanded="false"
-            aria-controls="primary-menu"
-        >
-            <span class="chevron" aria-hidden="true"></span>
-        </button>
-
-        <ul id="primary-menu" hidden>
+        <ul id="primary-menu">
             <li><a href="#home">Home</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="#about-me">About me</a></li>
@@ -38,7 +22,7 @@
     <header class="hero" id="home">
         <div class="hero-content">
             <h1>
-                Hi, I'm <span class="highlight">Juan Felipe.</span>
+                Hi, I'm <span class="highlight">Sanabria.</span>
                 <br>
                 I build digital experiences.
             </h1>
@@ -63,14 +47,19 @@
             <div class="hero-details">
                 <div>
                     <strong>01</strong>
-                    <span>Creative thinking</span>
-                </div>
-                <div>
-                    <strong>02</strong>
                     <span>Problem solving</span>
                 </div>
                 <div>
+                    <strong>02</strong>
+                    <span>Leadership</span>
+                </div>
+                <div>
                     <strong>03</strong>
+                    <span>Creative thinking</span>
+                </div>
+                
+                <div>
+                    <strong>04</strong>
                     <span>Continuous learning</span>
                 </div>
             </div>
@@ -97,14 +86,15 @@
             <div class="section-heading">
                 <div>
                     <span class="section-label">MY WORK</span>
-                    <h2 id="projects-heading">Featured College Projects</h2>
-                    <p>A selection of projects where I turn academical ideas into practical and optimized solutions.</p>
+                    <h2 id="projects-heading">Featured Projects</h2>
+                    <p>A selection of projects where I turn ideas into practical solutions.</p>
                 </div>
             </div>
 
             <div class="projects-grid">
                 <article class="project-card">
                     <div class="project-visual project-visual-one">
+                        <span class="project-category">DATA STRUCTURES</span>
                         <div class="project-icon" aria-hidden="true">
                             &lt;/&gt;
                         </div>
@@ -113,24 +103,24 @@
                     <div class="project-content">
                         <h3>SismoLab</h3>
                         <p>
-                            A software development project focused on creating
-                            useful features and solving real-world problems.
+                            Simple software for managing and reporting sismical events, 
+                            using tree's structures as a way to save and explore earthquakes.
                         </p>
 
                         <ul class="technology-list" aria-label="Technologies">
-                            <li>Python</li>
-                            <li>TailWind</li>
                             <li>React</li>
+                            <li>TailWind</li>
+                            <li>Python</li>
+                            <li>Flask</li>
+                            <li>Collaborative coding</li>
                         </ul>
 
-                        <a href="#contact" class="project-link">
-                            Learn more <span aria-hidden="true">&rarr;</span>
-                        </a>
                     </div>
                 </article>
 
                 <article class="project-card">
                     <div class="project-visual project-visual-two">
+                        <span class="project-category">DATA STRUCTURES</span>
                         <div class="project-icon" aria-hidden="true">
                             { }
                         </div>
@@ -139,19 +129,17 @@
                     <div class="project-content">
                         <h3>WarGraph</h3>
                         <p>
-                            An engineering project exploring programming,
-                            data structures, and innovative technological solutions.
+                            Dynamic and enjoyful game assited with AI
+                            where your mission is based on avoiding an enemy convoy
+                            reaching an exit through a graph.
                         </p>
 
                         <ul class="technology-list" aria-label="Technologies">
                             <li>Python</li>
-                            <li>Data Structures and Algorithms</li>
-                            <li>Git</li>
+                            <li>Algorithms</li>
+                            <li>Graph's theory</li>
+                            <li>SOLID practices</li>
                         </ul>
-
-                        <a href="#contact" class="project-link">
-                            Learn more <span aria-hidden="true">&rarr;</span>
-                        </a>
                     </div>
                 </article>
             </div>
@@ -160,11 +148,10 @@
         <section class="section about-section" id="about-me" aria-labelledby="about-heading">
             <div class="section-heading">
                 <div>
-                    <span class="section-label">GET TO KNOW ME</span>
+                    <span class="section-label">MY PERSONAL INFO</span>
                     <h2 id="about-heading">About me</h2>
                     <p>Technology, curiosity, and a passion for learning.</p>
                 </div>
-                <span class="section-number">02 / 03</span>
             </div>
 
             <div class="about-content">
@@ -172,13 +159,13 @@
                     <h3>Always learning. Always building.</h3>
 
                     <p>
-                        I'm a Systems and Computing Engineering student interested
+                        I'm a Colombian Systems and Computing Engineering student interested
                         in understanding how technology works and how it can be
                         used to create meaningful solutions.
                     </p>
 
                     <p>
-                        I enjoy exploring different areas of software engineering,
+                        I enjoy exploring different areas of study,
                         developing projects, learning new technologies, and
                         continuously improving my technical skills.
                     </p>
@@ -194,28 +181,36 @@
 
                     <ul class="skills-grid">
                         <li>
-                            <span class="skill-symbol">&lt;/&gt;</span>
+                            <span class="skill-symbol" aria-hidden="true">&lt;/&gt;</span>
                             <span>HTML & CSS</span>
                         </li>
                         <li>
-                            <span class="skill-symbol">JS</span>
+                            <span class="skill-symbol" aria-hidden="true">JS</span>
                             <span>JavaScript</span>
                         </li>
                         <li>
-                            <span class="skill-symbol">Py</span>
+                            <span class="skill-symbol" aria-hidden="true">Py</span>
                             <span>Python</span>
                         </li>
                         <li>
-                            <span class="skill-symbol">DB</span>
-                            <span>Databases</span>
+                            <span class="skill-symbol" aria-hidden="true">DB</span>
+                            <span>SQL</span>
                         </li>
                         <li>
-                            <span class="skill-symbol">Git</span>
+                            <span class="skill-symbol" aria-hidden="true">Git</span>
                             <span>Version Control</span>
                         </li>
                         <li>
-                            <span class="skill-symbol">{ }</span>
-                            <span>Problem Solving</span>
+                            <span class="skill-symbol" aria-hidden="true">DB</span>
+                            <span>MongoDB</span>
+                        </li>
+                        <li>
+                            <span class="skill-symbol" aria-hidden="true">⚛︎</span>
+                            <span>React</span>
+                        </li>
+                        <li>
+                            <span class="skill-symbol" aria-hidden="true">&lt;/&gt;</span>
+                            <span>Data Structures and Algorithms</span>
                         </li>
                     </ul>
                 </div>
@@ -232,11 +227,6 @@
                         technology, collaborations, and opportunities.
                         Feel free to send me a message.
                     </p>
-
-                    <div class="contact-decoration" aria-hidden="true">
-                        Let's build something great.
-                        <span>&rarr;</span>
-                    </div>
                 </div>
 
                 <form class="contact-form" action="#" method="post">
@@ -246,7 +236,7 @@
                             type="text"
                             id="name"
                             name="name"
-                            placeholder="John Doe"
+                            placeholder="Enter your name"
                             autocomplete="name"
                             required
                         >
@@ -258,7 +248,7 @@
                             type="email"
                             id="email"
                             name="email"
-                            placeholder="john@example.com"
+                            placeholder="Enter your email"
                             autocomplete="email"
                             required
                         >
