@@ -1,16 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of Juan Felipe Sanabria, featuring software development projects, technical skills, and contact information.">
+    <meta name="description"
+        content="Portfolio of Juan Felipe Sanabria, featuring software development projects, technical skills, and contact information.">
     <meta name="theme-color" content="#101827">
     <title>Juan Felipe Sanabria - Software Engineering</title>
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
 
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
     <nav class="site-nav" aria-label="Main navigation">
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-menu">Menu</button>
         <ul id="primary-menu">
             <li><a href="#home">Home</a></li>
             <li><a href="#projects">Projects</a></li>
@@ -46,20 +52,20 @@
 
             <div class="hero-details">
                 <div>
-                    <strong>01</strong>
+                    <strong aria-hidden="true">01</strong>
                     <span>Problem solving</span>
                 </div>
                 <div>
-                    <strong>02</strong>
+                    <strong aria-hidden="true">02</strong>
                     <span>Leadership</span>
                 </div>
                 <div>
-                    <strong>03</strong>
+                    <strong aria-hidden="true">03</strong>
                     <span>Creative thinking</span>
                 </div>
-                
+
                 <div>
-                    <strong>04</strong>
+                    <strong aria-hidden="true">04</strong>
                     <span>Continuous learning</span>
                 </div>
             </div>
@@ -80,7 +86,7 @@
         </div>
     </header>
 
-    <main>
+    <main id="main-content" tabindex="-1">
 
         <section class="section projects-section" id="projects" aria-labelledby="projects-heading">
             <div class="section-heading">
@@ -103,7 +109,7 @@
                     <div class="project-content">
                         <h3>SismoLab</h3>
                         <p>
-                            Simple software for managing and reporting sismical events, 
+                            Simple software for managing and reporting sismical events,
                             using tree's structures as a way to save and explore earthquakes.
                         </p>
 
@@ -234,45 +240,33 @@
                     </p>
                 </div>
 
-                <form class="contact-form" action="#" method="post">
+                <form class="contact-form" action="#" method="post" novalidate>
                     <div class="form-group">
                         <label for="name">Your name</label>
-                        <input
-                            type="text"
-                            id="name"
-                            name="name"
-                            placeholder="Enter your name"
-                            autocomplete="name"
-                            required
-                        >
+                        <input type="text" id="name" aria-describedby="name-error" name="name"
+                            placeholder="Enter your name" autocomplete="name" required>
+                        <span class="field-error" id="name-error"></span>
                     </div>
 
                     <div class="form-group">
                         <label for="email">Email address</label>
-                        <input
-                            type="email"
-                            id="email"
-                            name="email"
-                            placeholder="Enter your email"
-                            autocomplete="email"
-                            required
-                        >
+                        <input type="email" id="email" aria-describedby="email-error" name="email"
+                            placeholder="Enter your email" autocomplete="email" required>
+                        <span class="field-error" id="email-error"></span>
                     </div>
 
                     <div class="form-group">
                         <label for="message">Your message</label>
-                        <textarea
-                            id="message"
-                            name="message"
-                            rows="4"
-                            placeholder="Tell me about your idea..."
-                            required
-                        ></textarea>
+                        <textarea id="message" aria-describedby="message-error" name="message" rows="4"
+                            placeholder="Tell me about your idea..." required></textarea>
+                        <span class="field-error" id="message-error"></span>
                     </div>
 
                     <button type="submit" class="button button-primary submit-button">
                         Send message <span aria-hidden="true">&rarr;</span>
                     </button>
+
+                    <p class="form-status" role="status"></p>
                 </form>
             </div>
         </section>
@@ -286,4 +280,5 @@
 
     <script src="script.js"></script>
 </body>
+
 </html>

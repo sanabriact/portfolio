@@ -46,7 +46,23 @@ a {
     -webkit-tap-highlight-color: transparent;
 }
 
-/* NAVIGATION */
+/* SKIP LINK (visible on focus) */
+
+.skip-link {
+    position: fixed;
+    top: -100px;
+    left: 1rem;
+    z-index: 1100;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    background: var(--surface);
+    color: var(--dark);
+    font-weight: 700;
+}
+
+.skip-link:focus {
+    top: 1rem;
+}
 
 /* NAVIGATION */
 
@@ -69,6 +85,15 @@ a {
 
 .menu-toggle {
     display: none;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0.5rem 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 10px;
+    background: transparent;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
 }
 
 .site-nav ul {
@@ -312,7 +337,7 @@ a {
 }
 
 .section-label {
-    color: var(--primary);
+    color: var(--primary-dark);
     font-size: 0.75rem;
     font-weight: 850;
     letter-spacing: 0.17em;
@@ -332,7 +357,7 @@ a {
 }
 
 .section-number {
-    color: #98a2b3;
+    color: var(--muted);
     font-size: 0.8rem;
     font-weight: 750;
     white-space: nowrap;
@@ -507,7 +532,7 @@ a {
     place-items: center;
     border-radius: 10px;
     background: #edf2ff;
-    color: var(--primary);
+    color: var(--primary-dark);
     font-size: 0.8rem;
     font-weight: 850;
 }
@@ -528,6 +553,10 @@ a {
     background: var(--dark);
     color: white;
     box-shadow: 0 25px 65px rgba(16, 24, 39, 0.15);
+}
+
+.contact-card .section-label {
+    color: #77a0ff;
 }
 
 .contact-information h2 {
@@ -576,7 +605,7 @@ a {
 .form-group textarea {
     width: 100%;
     padding: 0.85rem 1rem;
-    border: 1px solid rgba(255, 255, 255, 0.15);
+    border: 1px solid #6b7a94;
     border-radius: 10px;
     outline: none;
     background: #1d293b;
@@ -593,6 +622,25 @@ a {
 .form-group input:focus,
 .form-group textarea:focus {
     border-color: #77a0ff;
+}
+
+.form-group input[aria-invalid="true"],
+.form-group textarea[aria-invalid="true"] {
+    border: 2px solid #ffb4ab;
+}
+
+.field-error,
+.form-status {
+    color: #ffb4ab;
+    font-size: 0.85rem;
+}
+
+.field-error:empty {
+    display: none;
+}
+
+.form-status {
+    margin: 0;
 }
 
 .form-group textarea {
@@ -648,8 +696,15 @@ button:focus-visible,
 a:focus-visible,
 input:focus-visible,
 textarea:focus-visible {
-    outline: 3px solid #77a0ff;
+    outline: 3px solid var(--primary);
     outline-offset: 4px;
+}
+
+/* Lighter focus ring on dark areas */
+.site-nav :focus-visible,
+.hero :focus-visible,
+.contact-card :focus-visible {
+    outline-color: #77a0ff;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -686,6 +741,26 @@ textarea:focus-visible {
 }
 
 @media (max-width: 700px) {
+    .menu-toggle {
+        display: inline-block;
+    }
+
+    .site-nav ul {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        flex-direction: column;
+        gap: 0.5rem;
+        width: 100%;
+        padding: 1rem;
+        background: var(--dark);
+        animation: menu-appear 180ms ease;
+    }
+
+    .site-nav ul[hidden] {
+        display: none;
+    }
+
     .hero {
         flex-direction: column;
         align-items: flex-start;
@@ -735,15 +810,6 @@ textarea:focus-visible {
         min-height: 68px;
         padding-inline: 1rem;
     }
-
-    .site-nav ul {
-        gap: 1rem;
-    }
-
-    .site-nav ul a {
-        font-size: 0.78rem;
-    }
-
 
     .hero {
         padding: 6.5rem 1.3rem 3.5rem;
